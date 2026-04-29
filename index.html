@@ -14,17 +14,25 @@
         <h1>AI Daily Digest</h1>
         <p class="hero-copy">Daily AI insights designed to feel calm, modern, and easy to read.</p>
       </div>
-      <nav class="site-nav" aria-label="Primary navigation">
-        <a href="#latest">Latest</a>
-        <a href="#why">Why it matters</a>
-        <a href="#footer">Stay in touch</a>
-      </nav>
+      <div class="header-actions">
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#latest">Latest</a>
+          <a href="#why">Why it matters</a>
+          <a href="#footer">Stay in touch</a>
+          <a href="#newsletter">Newsletter</a>
+        </nav>
+        <form class="header-search" role="search">
+          <input type="search" placeholder="Search AI topics" aria-label="Search AI topics" />
+          <button type="submit">Go</button>
+        </form>
+        <a class="nav-cta" href="#footer">Subscribe</a>
+      </div>
     </header>
 
     <main>
       <section class="hero-panel">
         <div class="hero-content">
-          <span class="hero-tag">Today’s AI pulse</span>
+          <span class="hero-tag">Todayï¿½s AI pulse</span>
           <h2>Sharper updates for curious thinkers.</h2>
           <p>Each edition brings concise analysis, practical takeaways, and news that matters for people building or using AI every day.</p>
           <div class="hero-actions">
@@ -38,6 +46,17 @@
           <p>From writing prompts to rapid prototyping, AI is helping creators iterate faster and ship better ideas.</p>
           <a href="#" class="post-link">Continue reading ?</a>
         </div>
+      </section>
+
+      <section class="post-controls">
+        <div class="category-filters" role="toolbar" aria-label="Category filters">
+          <button class="filter-pill active" type="button">All</button>
+          <button class="filter-pill" type="button">Trends</button>
+          <button class="filter-pill" type="button">Tools</button>
+          <button class="filter-pill" type="button">Design</button>
+          <button class="filter-pill" type="button">Learning</button>
+        </div>
+        <p class="filter-note">Filter the feed by topic or use the search above to find specific posts.</p>
       </section>
 
       <section id="latest" class="posts-grid">
@@ -105,7 +124,52 @@
     </main>
 
     <footer class="site-footer" id="footer">
-      <p>Made for AI-minded readers. Simple design, thoughtful content.</p>
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <h4>AI Daily Digest</h4>
+            <p>Thoughtful AI insights delivered every day.</p>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h5>Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#latest">Latest Articles</a></li>
+            <li><a href="#why">Why Subscribe</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+            <li><a href="#">About Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h5>Categories</h5>
+          <ul class="footer-links">
+            <li><a href="#">AI Trends</a></li>
+            <li><a href="#">Tools & Products</a></li>
+            <li><a href="#">Design Insights</a></li>
+            <li><a href="#">Learning Resources</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h5>Connect</h5>
+          <div class="social-links">
+            <a href="#" class="social-icon" aria-label="Twitter">Twitter</a>
+            <a href="#" class="social-icon" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" class="social-icon" aria-label="GitHub">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AI Daily Digest. All rights reserved.</p>
+        <div class="footer-meta">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
     </footer>
   </div>
 </body>
